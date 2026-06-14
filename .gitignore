@@ -1,0 +1,16 @@
+/build/
+/build-*/
+/cmake-build-*/
+CMakeUserPresets.json
+*.user
+*.user.*
+*.autosave
+*.obj
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+.DS_Store
+Thumbs.db
